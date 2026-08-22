@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/devpulse/static/css/main.f2d94f6b.css",
+    "main.js": "/devpulse/static/js/main.239ac7dd.js",
+    "static/js/453.25141900.chunk.js": "/devpulse/static/js/453.25141900.chunk.js",
+    "index.html": "/devpulse/index.html",
+    "main.f2d94f6b.css.map": "/devpulse/static/css/main.f2d94f6b.css.map",
+    "main.239ac7dd.js.map": "/devpulse/static/js/main.239ac7dd.js.map",
+    "453.25141900.chunk.js.map": "/devpulse/static/js/453.25141900.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f2d94f6b.css",
+    "static/js/main.239ac7dd.js"
+  ]
+}
